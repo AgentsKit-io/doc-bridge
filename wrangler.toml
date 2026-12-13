@@ -7,8 +7,9 @@
 # CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID, skips with a notice when either is missing, and
 # finishes with a curl smoke check (HTTP 200 + security headers).
 name = "ak-doc-bridge"
+preview_urls = false
 compatibility_date = "2026-10-01"
-workers_dev = true
+workers_dev = false
 
 [assets]
 directory = "apps/docs/out"
