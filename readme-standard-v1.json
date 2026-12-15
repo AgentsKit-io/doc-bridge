@@ -167,8 +167,8 @@
         }
       ],
       "freshness": {
-        "reviewedOn": "2026-10-02",
-        "reviewDueOn": "2026-12-13",
+        "reviewedOn": "2026-12-15",
+        "reviewDueOn": "2027-03-15",
         "sources": [
           "README.md",
           "doc-bridge.config.json",
@@ -231,8 +231,8 @@
         }
       ],
       "freshness": {
-        "reviewedOn": "2026-10-02",
-        "reviewDueOn": "2026-12-13",
+        "reviewedOn": "2026-12-15",
+        "reviewDueOn": "2027-03-15",
         "sources": [
           "README.md",
           "doc-bridge.config.json",
