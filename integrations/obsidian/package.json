@@ -11,5 +11,8 @@
     "esbuild": "0.28.2",
     "obsidian": "1.14.4",
     "vitest": "5.1.2"
+  },
+  "overrides": {
+    "vite": "8.4.5"
   }
 }
