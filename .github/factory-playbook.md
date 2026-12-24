@@ -3,7 +3,7 @@
 Manual for agents working on this repo. Source of truth for rules: `AGENTS.md`, `CONTRIBUTING.md`, `.github/workflows/ci.yml`.
 
 ## 1. Install
-- Node >= 22 (CI uses 22), pnpm 11.19.0 (pinned in CI). Package manager is pnpm only.
+- Node >= 22 (CI uses 22), pnpm 11.29.1 (pinned in CI). Package manager is pnpm only.
 - `pnpm install --frozen-lockfile` (same as CI).
 - Stale lockfile: run `pnpm install` once, commit the `pnpm-lock.yaml` change only if you changed dependencies. Prefer adding no dependency (AGENTS.md "Reuse first").
 - Env vars: none required for build/tests. Optional and never needed for Layer 0: `OLLAMA_*` style vars used only by `pnpm smoke:ollama`. Never commit values.
