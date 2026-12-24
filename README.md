@@ -8,7 +8,7 @@
 [![Node](https://img.shields.io/badge/node-%3E%3D22-339933?style=flat-square)](package.json)
 [![TypeScript](https://img.shields.io/badge/types-TypeScript-3178c6?style=flat-square)](dist/index.d.ts)
 
-**npm:** [`@agentskit/doc-bridge`](https://www.npmjs.com/package/@agentskit/doc-bridge) · **CLI:** `ak-docs` · **Landing:** [agentskit-io.github.io/doc-bridge](https://doc-bridge.agentskit.io/)
+**npm:** [`@agentskit/doc-bridge`](https://www.npmjs.com/package/@agentskit/doc-bridge) · **CLI:** `ak-docs` · **Landing:** [doc-bridge.agentskit.io](https://doc-bridge.agentskit.io/)
 
 **Topics:** `ai-agents` · `documentation` · `developer-experience` · `mcp` · `llms-txt` · `typescript`
 
@@ -148,11 +148,12 @@ No config, no docs to read first. Output shows before/after, a real handoff, gat
 
 ```
 After (handoff.resolve / query --agent)
-  ✓ target:  auth (packages/auth)
-  ✓ start:   docs/for-agents/packages/auth.md
-  ✓ edit:    packages/auth
-  ✓ checks:  pnpm --filter @demo/auth test · pnpm --filter @demo/auth lint
-  ✓ human guide: /docs/guides/auth
+  ✓ target:  example (src)
+  ✓ start:   docs/for-agents/packages/example.md
+  ✓ edit:    src
+  ✓ checks:  npm test
+  ✓ human guide: (none)
+  ✓ notes:   Starter ownership target — replace with your real modules
 
 Gate: red → green
 ```
@@ -233,7 +234,7 @@ pi install npm:@agentskit/doc-bridge
 
 ## Claude Desktop MCP Bundle
 
-Doc Bridge can be packaged as a local MCP Bundle for Claude Desktop. The bundle advertises 14 MCP tools, exercises 8 of them in its smoke test, and marks every tool except `docbridge.proposals` read-only. It asks the user to select the repository's `doc-bridge.config.json`; that file defines the project boundary Doc Bridge may read.
+Doc Bridge can be packaged as a local MCP Bundle for Claude Desktop. The bundle advertises 19 MCP tools, exercises 11 of them in its smoke test, and marks every tool except `docbridge.proposals` read-only. It asks the user to select the repository's `doc-bridge.config.json`; that file defines the project boundary Doc Bridge may read.
 
 From a clean checkout:
 
@@ -291,6 +292,7 @@ When a human guide is missing, handoffs surface it as a feature:
 
 ```bash
 ak-docs ask "who owns schemas"
+# Illustrative output (not this repository's answer; depends on your ownership map)
 # Best match: ownership os-core
 # Handoff preview
 #   start:  docs/for-agents/packages/os-core.md
@@ -338,8 +340,9 @@ dogfooding this repository), then verifies the committed index and configured
 gates without silently rebuilding them. It rejects non-exact package versions.
 See the [Marketplace guide](docs/MARKETPLACE.md).
 
-The guide is pinned to the published stable Action release `v1.7.45`; the
-checked-in package version is `2.6.0`.
+The guide pins commit `ee756a13`, recorded as v1.7.45 stable in the changelog; no
+tag or release named v1.7.45 exists in this repository. The checked-in package version is `2.6.0`,
+and npm's latest is `2.6.0` too.
 
 Coverage is repository-specific. Run `ak-docs doctor --badge` locally to emit
 current handoff and human-bridge badges, or `pnpm coverage:badge` in CI; this
@@ -424,10 +427,9 @@ ak-docs memory promote --pr              # opens draft PR via gh
 
 ## Status
 
-**Published npm package: v1.7.45 stable.** The working-tree package version is
-`1.8.0` and is not published yet. The Action example below intentionally pins
-the latest published stable release; the release workflow updates the package
-and Action version together when a new release is published.
+**Published npm package: 2.6.0 (latest).** The working-tree package version is
+`2.6.0`. The Action example below pins commit `ee756a13`, recorded as v1.7.45 stable
+in the changelog; no tag or release named v1.7.45 exists in this repository.
 
 The published package provides portable, fail-closed handoffs through the CLI,
 MCP server, CI action, and packaged skill; deterministic Documentation Standard
