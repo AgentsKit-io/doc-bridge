@@ -167,8 +167,8 @@
         }
       ],
       "freshness": {
-        "reviewedOn": "2026-10-02",
-        "reviewDueOn": "2026-12-13",
+        "reviewedOn": "2026-12-24",
+        "reviewDueOn": "2027-03-24",
         "sources": [
           "README.md",
           "doc-bridge.config.json",
@@ -178,7 +178,7 @@
             "fields": ["name", "description", "bin", "exports", "engines"]
           }
         ],
-        "sourceHash": "sha256:02ae61440b74a4115c547f2dfcc9e246220a74e27c77821c8d4c00ce26d3d02d"
+        "sourceHash": "sha256:8ce5d4e48ae58ea1ea8e8aa941440032c2122995472bfee2c5e7bbf79bf62e89"
       },
       "exceptions": []
     },
@@ -231,8 +231,8 @@
         }
       ],
       "freshness": {
-        "reviewedOn": "2026-10-02",
-        "reviewDueOn": "2026-12-13",
+        "reviewedOn": "2026-12-24",
+        "reviewDueOn": "2027-03-24",
         "sources": [
           "README.md",
           "doc-bridge.config.json",
@@ -242,7 +242,7 @@
             "fields": ["name", "description", "bin", "exports", "engines"]
           }
         ],
-        "sourceHash": "sha256:02ae61440b74a4115c547f2dfcc9e246220a74e27c77821c8d4c00ce26d3d02d"
+        "sourceHash": "sha256:8ce5d4e48ae58ea1ea8e8aa941440032c2122995472bfee2c5e7bbf79bf62e89"
       },
       "exceptions": []
     },
@@ -295,8 +295,8 @@
         }
       ],
       "freshness": {
-        "reviewedOn": "2026-10-02",
-        "reviewDueOn": "2027-01-12",
+        "reviewedOn": "2026-12-24",
+        "reviewDueOn": "2027-04-24",
         "sources": [
           "README.md",
           "doc-bridge.config.json",
@@ -306,7 +306,7 @@
             "fields": ["name", "description", "bin", "exports", "engines"]
           }
         ],
-        "sourceHash": "sha256:02ae61440b74a4115c547f2dfcc9e246220a74e27c77821c8d4c00ce26d3d02d"
+        "sourceHash": "sha256:8ce5d4e48ae58ea1ea8e8aa941440032c2122995472bfee2c5e7bbf79bf62e89"
       },
       "exceptions": []
     }

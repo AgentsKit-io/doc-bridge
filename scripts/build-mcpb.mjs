@@ -48,6 +48,17 @@ const stage = async () => {
   rmSync(stageDir, { recursive: true, force: true })
   rmSync(runtimeDir, { recursive: true, force: true })
   mkdirSync(runtimeDir, { recursive: true })
+  // ink 7 loads react-devtools-core only through a dynamic import that runs when DEV=true and the
+  // package is installed. The package is an optional peer that the MCPB never installs, and a static
+  // import left external would be hoisted and crash every start. Resolve it to an empty module.
+  const optionalDevtoolsStub = {
+    name: 'optional-react-devtools-stub',
+    setup(build) {
+      build.onResolve({ filter: /^react-devtools-core$/ }, () => ({ path: 'react-devtools-core', namespace: 'optional-stub' }))
+      build.onLoad({ filter: /.*/, namespace: 'optional-stub' }, () => ({ contents: 'export default {}', loader: 'js' }))
+    },
+  }
+
   await build({
     entryPoints: [resolve(root, 'bin', 'ak-docs.js')],
     bundle: true,
@@ -59,6 +70,7 @@ const stage = async () => {
     sourcemap: false,
     packages: 'bundle',
     external: ['typescript', ...new Set(builtinModules.flatMap((name) => [name, `node:${name}`]))],
+    plugins: [optionalDevtoolsStub],
     logLevel: 'info',
   })
 
