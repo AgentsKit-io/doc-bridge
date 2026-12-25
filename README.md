@@ -8,6 +8,8 @@
 [![Node](https://img.shields.io/badge/node-%3E%3D22-339933?style=flat-square)](package.json)
 [![TypeScript](https://img.shields.io/badge/types-TypeScript-3178c6?style=flat-square)](dist/index.d.ts)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-agentskit-io-doc-bridge-34a6ee67/badge.svg)](https://www.tensorblock.co/mcp/servers/github-agentskit-io-doc-bridge-34a6ee67)
+
 **npm:** [`@agentskit/doc-bridge`](https://www.npmjs.com/package/@agentskit/doc-bridge) · **CLI:** `ak-docs` · **Landing:** [doc-bridge.agentskit.io](https://doc-bridge.agentskit.io/)
 
 **Topics:** `ai-agents` · `documentation` · `developer-experience` · `mcp` · `llms-txt` · `typescript`
