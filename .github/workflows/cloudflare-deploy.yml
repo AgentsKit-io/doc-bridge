@@ -49,7 +49,7 @@ jobs:
       - if: steps.gate.outputs.has_secrets == 'true'
         uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
         with:
-          version: 11.29.1
+          version: 11.29.2
       - if: steps.gate.outputs.has_secrets == 'true'
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
