@@ -34,7 +34,7 @@ jobs:
           ref: ${{ env.RELEASE_TAG }}
       - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413
         with:
-          version: 11.29.1
+          version: 11.29.2
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
